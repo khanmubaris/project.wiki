@@ -1,0 +1,3 @@
+We are using the “The Movie DB” API (https://developers.themoviedb.org/) to fetch data about movies, such as their title, origin, release data, vote average, vote count, popularity, etc. The search criteria is just title-based, and the summary results will just show movies that match that title to some degree. In terms of the details results, we provide the title, poster, popularity, overview, genres, and release date.
+
+In terms of an example query, you can search "Super" and you'll see "Super 8", "Super Mario", "Super Firefighters"...etc. Essentially just titles of movies that have the keyword in them.
