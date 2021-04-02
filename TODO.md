@@ -1,4 +1,3 @@
--Quick fix: Map details page to 'details' instead of 'movies' -> Osman
 -Maybe during demo, talk to TAs about map issue with genres? (if we can't figure it out before)
 -Login & register -> implement these (potentially with Google login) -> Mubaris
 -Profile page -> followers, favorite / like movie -> start with static -> Eshwari
